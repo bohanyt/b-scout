@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bscout"
+version = "0.2.0a1"
+description = "What text was on screen, and when"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["av>=14", "numpy>=2", "rapidocr>=3.10", "onnxruntime>=1.20"]
+
+[project.scripts]
+bscout = "bscout.screen_text:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
